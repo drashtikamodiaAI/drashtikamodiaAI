@@ -38,6 +38,6 @@ I am an MBBS graduate transitioning into Healthcare AI, combining clinical knowl
 
 ### Let's Connect
 
-LinkedIn: *(Add your LinkedIn URL)*
+LinkedIn: www.linkedin.com/in/drashti-kamodia-9b744b3a9 
 
 GitHub: https://github.com/drashtikamodiaAI
